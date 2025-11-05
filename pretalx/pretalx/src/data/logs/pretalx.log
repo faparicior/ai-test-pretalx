@@ -1,0 +1,12 @@
+WARNING 2025-11-03 18:16:24,513 pretalx.common.templatetags.vite vite Error reading vite manifest at /app/code/src/static.dist/pretalx-manifest.json: [Errno 2] No such file or directory: '/app/code/src/static.dist/pretalx-manifest.json'
+INFO 2025-11-03 18:16:39,930 django.utils.autoreload autoreload Watching for file changes with StatReloader
+WARNING 2025-11-03 18:17:13,161 pretalx.common.templatetags.vite vite Error reading vite manifest at /app/code/src/static.dist/pretalx-manifest.json: [Errno 2] No such file or directory: '/app/code/src/static.dist/pretalx-manifest.json'
+INFO 2025-11-03 18:17:16,921 django.utils.autoreload autoreload Watching for file changes with StatReloader
+WARNING 2025-11-03 18:19:55,717 pretalx.common.templatetags.vite vite Error reading vite manifest at /app/code/src/static.dist/pretalx-manifest.json: [Errno 2] No such file or directory: '/app/code/src/static.dist/pretalx-manifest.json'
+INFO 2025-11-03 18:19:59,511 django.utils.autoreload autoreload Watching for file changes with StatReloader
+WARNING 2025-11-05 17:55:41,396 pretalx.common.templatetags.vite vite Error reading vite manifest at /app/code/src/static.dist/pretalx-manifest.json: [Errno 2] No such file or directory: '/app/code/src/static.dist/pretalx-manifest.json'
+INFO 2025-11-05 17:55:45,817 django.utils.autoreload autoreload Watching for file changes with StatReloader
+WARNING 2025-11-05 18:04:53,753 pretalx.common.templatetags.vite vite Error reading vite manifest at /app/code/src/static.dist/pretalx-manifest.json: [Errno 2] No such file or directory: '/app/code/src/static.dist/pretalx-manifest.json'
+INFO 2025-11-05 18:04:57,554 django.utils.autoreload autoreload Watching for file changes with StatReloader
+WARNING 2025-11-05 18:10:14,395 pretalx.common.templatetags.vite vite Error reading vite manifest at /app/code/src/static.dist/pretalx-manifest.json: [Errno 2] No such file or directory: '/app/code/src/static.dist/pretalx-manifest.json'
+INFO 2025-11-05 18:10:18,234 django.utils.autoreload autoreload Watching for file changes with StatReloader

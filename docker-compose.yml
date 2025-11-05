@@ -1,0 +1,23 @@
+# docker-compose.yml
+services:
+  pretalx:
+    build: .
+    command: >
+      /bin/bash -c "
+      . /app/.venv/bin/activate &&
+      pip install -e /app/code[dev] &&
+      cd /app/code/src &&
+      python manage.py migrate --noinput &&
+      python manage.py collectstatic --noinput &&
+      python manage.py runserver 0.0.0.0:8000
+      "
+    volumes:
+      - ./pretalx/pretalx:/app/code     # ← Your code is here!
+      - ./data:/app/data                # ← Config, logs, media
+    ports:
+      - "8000:8000"
+    environment:
+      - PRETALX_CFG=/app/data/.pretalx.cfg
+      - DATABASE_URL=sqlite:////app/data/db.sqlite3
+      - REDIS_URL=
+    working_dir: /app/code/src

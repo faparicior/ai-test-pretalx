@@ -1,0 +1,25 @@
+<!--
+SPDX-FileCopyrightText: 2020-present Tobias Kunze
+SPDX-License-Identifier: AGPL-3.0-only WITH LicenseRef-Pretalx-AGPL-3.0-Terms
+-->
+
+{% extends "orga/base.html" %}
+
+{% load i18n %}
+{% load static %}
+
+{% block extra_title %}{% translate "Event History" %} :: {% endblock extra_title %}
+
+{% block stylesheets %}
+    <link rel="stylesheet" href="{% static "orga/css/ui/history.css" %}">
+{% endblock stylesheets %}
+
+{% block content %}
+    <h2>{% translate "Event History" %}</h2>
+    <div class="dashboard-history">
+
+        {% include "common/logs.html" with entries=log_entries %}
+        {% include "orga/includes/pagination.html" %}
+
+    </div>
+{% endblock content %}
